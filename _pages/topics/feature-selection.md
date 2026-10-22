@@ -14,33 +14,30 @@ Selecting the most informative features improves the accuracy, interpretability,
 ---
 
 #### Mathematical Methods in Feature Selection: A Review
-*   **F. Kamalov**, H. Sulieman, A. Alzaatreh, M. Emarly, H. Chamlal, M. Safaraliev
-*   Mathematics (2025). [https://doi.org/10.3390/math13060996](https://doi.org/10.3390/math13060996).
+*   <span class="pub-cite">**F. Kamalov**, H. Sulieman, A. Alzaatreh, M. Emarly, H. Chamlal, M. Safaraliev</span>
+*   <span class="pub-cite">Mathematics (2025). [https://doi.org/10.3390/math13060996](https://doi.org/10.3390/math13060996).</span>
 
----
-
-#### Empirical Analysis of Feature Selection Methods Under Varying Selection Thresholds
-*   A. Ibrahim, **F. Kamalov**
-*   Advances in Science and Engineering Technology International Conferences (ASET) (2025). [https://doi.org/10.1109/ASET66891.2025.11428109](https://doi.org/10.1109/ASET66891.2025.11428109).
 
 ---
 
 #### Nested ensemble selection: An effective hybrid feature selection method
-*   **F. Kamalov**, H. Sulieman, S. Moussa, J. Reyes, M. Safaraliev
-*   Heliyon (2023). [https://doi.org/10.1016/j.heliyon.2023.e19686](https://doi.org/10.1016/j.heliyon.2023.e19686).
+*   <span class="pub-cite">**F. Kamalov**, H. Sulieman, S. Moussa, J. Reyes, M. Safaraliev</span>
+*   <span class="pub-cite">Heliyon (2023). [https://doi.org/10.1016/j.heliyon.2023.e19686](https://doi.org/10.1016/j.heliyon.2023.e19686).</span>
 
 ---
 
 #### Synthetic Data for Feature Selection
-*   **F. Kamalov**, H. Sulieman, A. Cherukuri
-*   Lecture Notes in Computer Science (2023). [https://doi.org/10.1007/978-3-031-42508-0_32](https://doi.org/10.1007/978-3-031-42508-0_32).
+*   <span class="pub-cite">**F. Kamalov**, H. Sulieman, A. Cherukuri</span>
+*   <span class="pub-cite">Lecture Notes in Computer Science (2023). [https://doi.org/10.1007/978-3-031-42508-0_32](https://doi.org/10.1007/978-3-031-42508-0_32).</span>
 
 ---
 
-#### XyGen: Synthetic data generator for feature selection
-*   **F. Kamalov**, S. Elnaffar, H. Sulieman, A. Cherukuri
-*   Software Impacts (2023). [https://doi.org/10.1016/j.simpa.2023.100485](https://doi.org/10.1016/j.simpa.2023.100485).
+#### Feature selection in imbalanced data
+*   <span class="pub-cite">**F. Kamalov**, F. Thabtah, H. H. Leung</span>
+*   <span class="pub-cite">Annals of Data Science (2023). [https://doi.org/10.1007/s40745-021-00366-5](https://doi.org/10.1007/s40745-021-00366-5).</span>
 
 ---
 
 [&larr; Back to all publications]({{ base_path }}/publications/)
+
+{% include pub-abstract-toggle.html %}
