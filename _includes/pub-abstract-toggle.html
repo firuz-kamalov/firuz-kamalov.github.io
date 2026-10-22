@@ -1,0 +1,44 @@
+<style>
+  .pub-abstract { font-size: 0.72em; line-height: 1.5; color: #555; }
+  .pub-abstract .abs-toggle { cursor: pointer; color: #52adc8; text-decoration: none; font-weight: bold; }
+  .pub-abstract .abs-toggle:hover { text-decoration: underline; }
+</style>
+<script>
+  // Show only the first part of each abstract; clicking the ellipsis reveals the rest.
+  document.addEventListener("DOMContentLoaded", function () {
+    var LIMIT = 200;
+    document.querySelectorAll(".pub-abstract").forEach(function (el) {
+      var label = el.querySelector("strong");
+      var labelText = label ? label.textContent : "";
+      var full = el.textContent.slice(el.textContent.indexOf(labelText) + labelText.length).trim();
+      if (full.length <= LIMIT + 40) return;
+      var cut = full.lastIndexOf(" ", LIMIT);
+      var short = full.slice(0, cut > 0 ? cut : LIMIT).replace(/[\s,;:.]+$/, "");
+
+      var text = document.createTextNode(" " + short);
+      var toggle = document.createElement("a");
+      toggle.className = "abs-toggle";
+      toggle.setAttribute("role", "button");
+      toggle.setAttribute("tabindex", "0");
+      toggle.title = "Show full abstract";
+      toggle.textContent = " ...";
+
+      var expanded = false;
+      function flip() {
+        expanded = !expanded;
+        text.textContent = " " + (expanded ? full : short);
+        toggle.textContent = expanded ? " [less]" : " ...";
+        toggle.title = expanded ? "Collapse abstract" : "Show full abstract";
+      }
+      toggle.addEventListener("click", flip);
+      toggle.addEventListener("keydown", function (e) {
+        if (e.key === "Enter" || e.key === " ") { e.preventDefault(); flip(); }
+      });
+
+      el.textContent = "";
+      if (label) el.appendChild(label);
+      el.appendChild(text);
+      el.appendChild(toggle);
+    });
+  });
+</script>
