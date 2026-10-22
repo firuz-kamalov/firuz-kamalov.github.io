@@ -1,10 +1,10 @@
 <style>
-  .pub-abstract { font-size: 0.72em; line-height: 1.5; color: #555; }
+  .pub-abstract { font-size: 0.72em; line-height: 1.5; opacity: 0.85; }
   .pub-abstract .abs-toggle { cursor: pointer; color: #52adc8; text-decoration: none; font-weight: bold; }
   .pub-abstract .abs-toggle:hover { text-decoration: underline; }
 </style>
 <script>
-  // Show only the first part of each abstract; clicking the ellipsis reveals the rest.
+  /* Show only the first part of each abstract; clicking the ellipsis reveals the rest. */
   document.addEventListener("DOMContentLoaded", function () {
     var LIMIT = 200;
     document.querySelectorAll(".pub-abstract").forEach(function (el) {
