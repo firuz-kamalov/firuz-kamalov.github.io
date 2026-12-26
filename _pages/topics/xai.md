@@ -13,6 +13,12 @@ Modern machine learning models are powerful but often opaque. My work in explain
 
 ---
 
+#### Interpretable models outperform distilled surrogates in MRI-based Alzheimer's disease classification
+*   <span class="pub-cite">**F. Kamalov**, A. Ibrahim, K. Elgazzar</span>
+*   <span class="pub-cite">Biomedical Signal Processing and Control (2027). [https://doi.org/10.1016/j.bspc.2026.112061](https://doi.org/10.1016/j.bspc.2026.112061).</span>
+
+---
+
 #### Path-sampled integrated gradients
 *   <span class="pub-cite">**F. Kamalov**, F. Thabtah, R. Sivaraj, N. Abdelhamid</span>
 *   <span class="pub-cite">Gulf Journal of Mathematics (2026). [https://doi.org/10.56947/gjom.v22i1.4141](https://doi.org/10.56947/gjom.v22i1.4141).</span>

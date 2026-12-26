@@ -38,6 +38,24 @@ Selecting the most informative features improves the accuracy, interpretability,
 
 ---
 
+#### Orthogonal variance decomposition based feature selection
+*   <span class="pub-cite">**F. Kamalov**</span>
+*   <span class="pub-cite">Expert Systems with Applications (2021). [https://doi.org/10.1016/j.eswa.2021.115191](https://doi.org/10.1016/j.eswa.2021.115191).</span>
+
+---
+
+#### Least Loss: A simplified filter method for feature selection
+*   <span class="pub-cite">F. Thabtah, **F. Kamalov**, S. Hammoud, S. R. Shahamiri</span>
+*   <span class="pub-cite">Information Sciences (2020). [https://doi.org/10.1016/j.ins.2020.05.017](https://doi.org/10.1016/j.ins.2020.05.017).</span>
+
+---
+
+#### Generalized feature similarity measure
+*   <span class="pub-cite">**F. Kamalov**</span>
+*   <span class="pub-cite">Annals of Mathematics and Artificial Intelligence (2020). [https://doi.org/10.1007/s10472-020-09700-8](https://doi.org/10.1007/s10472-020-09700-8).</span>
+
+---
+
 [&larr; Back to all publications]({{ base_path }}/publications/)
 
 {% include pub-abstract-toggle.html %}
