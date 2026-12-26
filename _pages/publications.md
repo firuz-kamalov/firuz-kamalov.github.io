@@ -44,6 +44,12 @@ author_profile: true
 
 ---
 
+### A theoretical distribution analysis of synthetic minority oversampling technique (SMOTE) for imbalanced learning
+*   <span class="pub-abstract"><strong>Abstract:</strong> Class imbalance occurs when the class distribution is not equal. Namely, one class is under-represented (minority class), and the other class has significantly more samples in the data (majority class). The class imbalance problem is prevalent in many real world applications. Generally, the under-represented minority class is the class of interest. The synthetic minority over-sampling technique (SMOTE) method is considered the most prominent method for handling unbalanced data. The SMOTE method generates new synthetic data patterns by performing linear interpolation between minority class samples and their K nearest neighbors. However, the SMOTE generated patterns do not necessarily conform to the original minority class distribution. This paper develops a novel theoretical analysis of the SMOTE method by deriving the probability distribution of the SMOTE generated samples. To the best of our knowledge, this is the first work deriving a mathematical formulation for the SMOTE patterns’ probability distribution. This allows us to compare the density of the generated samples with the true underlying class-conditional density, in order to assess how representative the generated samples are. The derived formula is verified by computing it on a number of densities versus densities computed and estimated empirically.</span>
+*   <span class="pub-cite">Machine Learning (2024). [https://doi.org/10.1007/s10994-022-06296-4](https://doi.org/10.1007/s10994-022-06296-4).</span>
+
+---
+
 <h2 id="ai-in-education" style="scroll-margin-top: 100px;"><a href="{{ base_path }}/publications/ai-in-education/" title="More on this topic">3. AI in Education</a></h2>
 
 ### Evolution of AI in Education: Agentic Workflows
@@ -58,6 +64,12 @@ author_profile: true
 
 ---
 
+### New Era of Artificial Intelligence in Education: Towards a Sustainable Multifaceted Revolution
+*   <span class="pub-abstract"><strong>Abstract:</strong> The recent high performance of ChatGPT on several standardized academic tests has thrust the topic of artificial intelligence (AI) into the mainstream conversation about the future of education. As deep learning is poised to shift the teaching paradigm, it is essential to have a clear understanding of its effects on the current education system to ensure sustainable development and deployment of AI-driven technologies at schools and universities. This research aims to investigate the potential impact of AI on education through review and analysis of the existing literature across three major axes: applications, advantages, and challenges. Our review focuses on the use of artificial intelligence in collaborative teacher–student learning, intelligent tutoring systems, automated assessment, and personalized learning. We also report on the potential negative aspects, ethical issues, and possible future routes for AI implementation in education. Ultimately, we find that the only way forward is to embrace the new technology, while implementing guardrails to prevent its abuse.</span>
+*   <span class="pub-cite">Sustainability (2023). [https://doi.org/10.3390/su151612451](https://doi.org/10.3390/su151612451).</span>
+
+---
+
 <h2 id="feature-selection" style="scroll-margin-top: 100px;"><a href="{{ base_path }}/publications/feature-selection/" title="More on this topic">4. Feature Selection</a></h2>
 
 ### Mathematical methods in feature selection: A review
@@ -69,6 +81,12 @@ author_profile: true
 ### Feature selection in imbalanced data
 *   <span class="pub-abstract"><strong>Abstract:</strong> The traditional feature selection methods are not suitable for imbalanced data as they tend to be biased towards the majority class. This problem is particularly acute in the field of medical diagnostics and fraud detection where the class distribution is highly skewed. In this paper, we propose a novel filter approach using decision tree-based F1-score. The F1-score incorporates the accuracy with respect to the minority class data and hence is a good measure in the case of imbalanced data. In the proposed implementation, the F1-score is calculated based on a 1-dimensional decision tree classifier resulting in a fast and effective feature evaluation method. Numerical experiments confirm that the proposed method achieves robust dimensionality reduction and accuracy results. In addition, the low computational complexity of the algorithm makes it a practical choice for big data applications.</span>
 *   <span class="pub-cite">Annals of Data Science (2023). [https://doi.org/10.1007/s40745-021-00366-5](https://doi.org/10.1007/s40745-021-00366-5).</span>
+
+---
+
+### Orthogonal variance decomposition based feature selection
+*   <span class="pub-abstract"><strong>Abstract:</strong> Existing feature selection methods fail to properly account for interactions between features when evaluating feature subsets. In this paper, we attempt to remedy this issue by using orthogonal variance decomposition to evaluate features. The orthogonality of the decomposition allows us to directly calculate the total contribution of a feature to the output variance. Thus we obtain an efficient algorithm for feature evaluation which takes into account interactions among features. Numerical experiments demonstrate that our method accurately identifies relevant features and improves the accuracy of numerical models.</span>
+*   <span class="pub-cite">Expert Systems with Applications (2021). [https://doi.org/10.1016/j.eswa.2021.115191](https://doi.org/10.1016/j.eswa.2021.115191).</span>
 
 ---
 
