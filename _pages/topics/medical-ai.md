@@ -25,9 +25,9 @@ Machine learning can support earlier and more reliable diagnosis, provided its p
 
 ---
 
-#### Selectively Augmented Decision Tree for Explainable Dementia Detection
+#### Selectively Augmented Decision Tree: A Novel Approach for Explainable Dementia Detection
 *   <span class="pub-cite">**F. Kamalov**, F. Thabtah, D. Peebles, A. Ibrahim</span>
-*   <span class="pub-cite">Preprint (2026). [https://doi.org/10.64898/2026.02.03.26345441](https://doi.org/10.64898/2026.02.03.26345441).</span>
+*   <span class="pub-cite">Journal of Information & Knowledge Management (2026). [https://doi.org/10.1142/S021964922650084X](https://doi.org/10.1142/S021964922650084X).</span>
 
 ---
 
