@@ -25,12 +25,6 @@ In many real-world problems, such as fraud detection, network intrusion detectio
 
 ---
 
-#### Theoretical Convergence of SMOTE-Generated Samples
-*   <span class="pub-cite">**F. Kamalov**, H. Sulieman, W. Pedrycz</span>
-*   <span class="pub-cite">arXiv preprint (2026). [https://doi.org/10.48550/arXiv.2601.01927](https://doi.org/10.48550/arXiv.2601.01927).</span>
-
----
-
 #### Analytical formulation of synthetic minority oversampling technique (SMOTE) for imbalanced learning
 *   <span class="pub-cite">**F. Kamalov**, S. Choutri, A. Atiya</span>
 *   <span class="pub-cite">Gulf Journal of Mathematics (2025). [https://doi.org/10.56947/gjom.v19i1.2639](https://doi.org/10.56947/gjom.v19i1.2639).</span>
